@@ -12,7 +12,7 @@ public class ForEachMethod {
 		
 		mov.forEach(m -> System.out.println(m));
 		
-		System.out.println();
+		System.out.println(mov);
 		
 		mov.forEach(System.out::println);
 		
